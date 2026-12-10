@@ -20,8 +20,7 @@ corepack_version=0.36.0
 # Version of the image
 
 # renovate: datasource=docker packageName=docker.io/surrealdb/surrealdb
-APP_VERSION=v3.0
-
+APP_VERSION=v3.3.5
 # Create a new empty container image
 container=$(buildah from scratch)
 
